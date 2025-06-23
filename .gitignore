@@ -1,0 +1,7 @@
+.venv/
+.DS_Store
+.vscode/
+__pycache__/
+tempCodeRunnerFile.py
+test-files/
+old_files/
