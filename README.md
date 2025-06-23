@@ -1,5 +1,24 @@
 # MessageHub - Qt/PySide6 UI Demo
 
+<!-- Screenshots Gallery -->
+<p align="center">
+  <img src="screenshots/screenshot1.png" alt="Main UI" width="22%" style="display:inline-block; margin-right:2px;"/>
+  <img src="screenshots/screenshot2.png" alt="Theme Change" width="22%" style="display:inline-block; margin-right:2px;"/>
+  <img src="screenshots/screenshot3.png" alt="Theme Change" width="22%" style="display:inline-block; margin-right:2px;"/>
+  <img src="screenshots/screenshot4.png" alt="Settings Panel" width="22%" style="display:inline-block;"/>
+</p>
+
+<!-- 4 ekran görüntüsü üstte, birleşik halde gösterildi. -->
+
+<!-- Demo GIF -->
+<p align="center">
+  <img src="screenshots/demo.gif" alt="MessageHub Demo" width="90%"/>
+</p>
+
+<!-- Demo gif görsellerin altına eklendi. -->
+
+# MessageHub - Qt/PySide6 UI Demo
+
 A modern, feature-rich user interface demonstration built with Qt/PySide6, showcasing advanced UI components, theming system, and responsive design patterns.
 
 ## 🎨 Features
@@ -183,4 +202,4 @@ For questions or suggestions, please open an issue on GitHub.
 
 ---
 
-*This is a UI demonstration project showcasing Qt/PySide6 capabilities. All functionality is simulated for demonstration purposes.* 
+*This is a UI demonstration project showcasing Qt/PySide6 capabilities. All functionality is simulated for demonstration purposes.*
